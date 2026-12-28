@@ -1,3 +1,4 @@
+import { IMAGE_MAP } from "@/data/products";
 import Image from "next/image";
 import Link from "next/link";
 import { BadgeCheck, CreditCard, MapPin, Phone, ShieldCheck, Truck, Mail } from "lucide-react";
@@ -58,9 +59,9 @@ export default function HomePage() {
 
           <div className="relative mx-auto grid w-full max-w-xl grid-cols-3 items-center gap-3 sm:gap-4">
             {[
-              { src: "/products/011.jpg", href: "/products/dell-latitude-5410", cls: "translate-y-6 -rotate-3" },
-              { src: "/products/008.jpg", href: "/products/dell-latitude-5430", cls: "-translate-y-2 scale-110 z-10" },
-              { src: "/products/013.jpg", href: "/products/lenovo-thinkpad-yoga-x390", cls: "translate-y-6 rotate-3" },
+              { src: `/products/${IMAGE_MAP["011"]}`, href: "/products/dell-latitude-5410", cls: "translate-y-6 -rotate-3" },
+              { src: `/products/${IMAGE_MAP["008"]}`, href: "/products/dell-latitude-5430", cls: "-translate-y-2 scale-110 z-10" },
+              { src: `/products/${IMAGE_MAP["013"]}`, href: "/products/lenovo-thinkpad-yoga-x390", cls: "translate-y-6 rotate-3" },
             ].map((h, i) => (
               <Link
                 key={h.src}
