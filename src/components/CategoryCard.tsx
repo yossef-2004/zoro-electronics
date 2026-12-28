@@ -1,3 +1,4 @@
+import { IMAGE_MAP } from "@/data/products";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
@@ -14,7 +15,7 @@ export default function CategoryCard({ category }: { category: Category }) {
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-[#071236]">
         <Image
-          src={`/products/${String(category.cover).padStart(3, "0")}.jpg`}
+          src={`/products/${IMAGE_MAP[String(category.cover).padStart(3, "0")]}`}
           alt={category.name}
           fill
           sizes="(min-width:1024px) 22vw, (min-width:640px) 45vw, 92vw"

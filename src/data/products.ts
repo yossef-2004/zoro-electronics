@@ -1,4 +1,4 @@
-const IMAGE_MAP: Record<string, string> = {
+export const IMAGE_MAP: Record<string, string> = {
   "002": "002-1881660553968876.jpg",
   "003": "003-1881660550635543.jpg",
   "004": "004-1881660547302210.jpg",
