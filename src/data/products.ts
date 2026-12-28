@@ -145,7 +145,7 @@ const ordinalAr: Record<number, string> = {
   4: "الرابع", 6: "السادس", 7: "السابع", 8: "الثامن", 10: "العاشر", 11: "الحادي عشر", 12: "الثاني عشر",
 };
 
-const imgPath = (n: number) => `/products/${String(n).padStart(3, "0")}.jpg`;
+const imgPath = (n: number) => `/products/` + fs.readdirSync("public/products").find(f => f.startsWith(String(n).padStart(3, "0") + "-"));
 
 function buildName(r: Raw): string {
   const base = `${r.brand} ${r.series} ${r.model}`;
