@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --zoro-navy: #0a1a4d;
+  --zoro-blue: #1d6bff;
+  --zoro-amber: #ffb703;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #cfe0ff;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fade-up 0.6s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .fade-up {
+    animation: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid #1d6bff;
+  outline-offset: 2px;
+}
